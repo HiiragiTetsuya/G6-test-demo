@@ -1,0 +1,31 @@
+{
+  "name": "vue-g6-workflow",
+  "version": "1.0.0",
+  "description": "基于Vue和G6的工作流程图项目",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@antv/g6": "^4.8.24",
+    "@antv/util": "^3.3.5",
+    "@element-plus/icons-vue": "^2.3.2",
+    "element-plus": "^2.11.4",
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.4.5"
+  },
+  "keywords": [
+    "vue",
+    "g6",
+    "workflow",
+    "flowchart"
+  ],
+  "author": "",
+  "license": "MIT"
+}
